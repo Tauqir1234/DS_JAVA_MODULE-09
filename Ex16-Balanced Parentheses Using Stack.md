@@ -22,8 +22,8 @@ To write a Java program that verifies whether the parentheses (brackets) in an i
 ```java
 /*
 Program to verify whether the parentheses (brackets) in an input string are balanced
-Developed by: Rohit GP
-Register Number: 212224220082
+Developed by: Tauqir Ahmed S
+Register Number: 212224040349
 */
 
 import java.util.Scanner;
