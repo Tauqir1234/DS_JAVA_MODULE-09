@@ -16,8 +16,8 @@ To simulate the functioning of a ticket counter that operates on a First-In-Firs
 ```java
 /*
 Program to functioning of a ticket counter that operates on a First-In-First-Out (FIFO)
-Developed by: Rohit GP
-Register Number: 212224220082
+Developed by: Tauqir Ahmed S
+Register Number: 212224040349
 */
 
 
